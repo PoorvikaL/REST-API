@@ -1,0 +1,16 @@
+
+h1 {
+   color: #1d1813;
+}
+
+.post {
+    background-color: #e4d1d1;
+    font-style: oblique;
+}
+.user {
+    font-style: italic;
+}
+
+.delbtn {
+    background-color: #907b7c;
+ }
